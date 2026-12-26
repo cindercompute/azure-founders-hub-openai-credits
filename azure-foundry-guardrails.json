@@ -1,0 +1,15 @@
+{
+  "provider": "Microsoft Azure OpenAI / Foundry",
+  "preferred_regions": [
+    "eastus",
+    "eastus2",
+    "swedencentral"
+  ],
+  "target_tiers": [
+    "Tier 5",
+    "Tier 6"
+  ],
+  "isolation_unit": "Dedicated Resource Group + Scoped Endpoint Key",
+  "root_handoff_required": false,
+  "estimator_url": "https://cindercompute.com/azure-founders-hub-openai-quotas"
+}
